@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000" flood-opacity=".35"/>
+    </filter>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E84B1A" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#1A5CB5" stop-opacity=".35"/>
+    </linearGradient>
+  </defs>
+
+  <!-- soft backdrop -->
+  <circle cx="400" cy="300" r="250" fill="url(#glow)" opacity=".55"/>
+
+  <!-- phone -->
+  <g filter="url(#sh)">
+    <rect x="262" y="28" width="276" height="548" rx="40" fill="#0f1217"/>
+    <rect x="274" y="40" width="252" height="524" rx="30" fill="#ffffff"/>
+  </g>
+  <rect x="362" y="50" width="76" height="16" rx="8" fill="#0f1217"/>
+
+  <!-- app header -->
+  <text x="294" y="98" font-size="11" fill="#6b7280">Merchant portal</text>
+  <text x="294" y="122" font-size="20" font-weight="800" fill="#0f1217">New order</text>
+
+  <!-- customer field -->
+  <text x="294" y="156" font-size="10.5" font-weight="700" fill="#6b7280" letter-spacing=".5">CUSTOMER</text>
+  <rect x="294" y="164" width="212" height="38" rx="9" fill="#f8f9fb" stroke="#e5e7eb"/>
+  <text x="308" y="188" font-size="13" fill="#0f1217">Grace E.</text>
+
+  <!-- LGA field -->
+  <text x="294" y="226" font-size="10.5" font-weight="700" fill="#6b7280" letter-spacing=".5">DELIVERY LGA</text>
+  <rect x="294" y="234" width="212" height="38" rx="9" fill="#f8f9fb" stroke="#e5e7eb"/>
+  <text x="308" y="258" font-size="13" fill="#0f1217">Calabar Municipal</text>
+  <path d="M486 250l5 5 5-5" fill="none" stroke="#6b7280" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- payment type -->
+  <text x="294" y="296" font-size="10.5" font-weight="700" fill="#6b7280" letter-spacing=".5">PAYMENT TYPE</text>
+  <rect x="294" y="304" width="212" height="44" rx="10" fill="#f3f4f6"/>
+  <rect x="298" y="308" width="110" height="36" rx="8" fill="#E84B1A"/>
+  <text x="353" y="331" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">Pay on Delivery</text>
+  <text x="457" y="331" font-size="12.5" font-weight="600" fill="#374151" text-anchor="middle">Prepaid</text>
+
+  <!-- amount -->
+  <text x="294" y="374" font-size="10.5" font-weight="700" fill="#6b7280" letter-spacing=".5">AMOUNT TO COLLECT</text>
+  <rect x="294" y="382" width="212" height="38" rx="9" fill="#f8f9fb" stroke="#e5e7eb"/>
+  <text x="308" y="406" font-size="13" fill="#0f1217">₦18,500</text>
+
+  <!-- book button -->
+  <rect x="294" y="444" width="212" height="44" rx="10" fill="#0f1217"/>
+  <text x="400" y="471" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">Book order</text>
+  <text x="400" y="516" font-size="10.5" fill="#6b7280" text-anchor="middle">Choose per order. Change any time.</text>
+
+  <!-- floating card: delivered -->
+  <g filter="url(#sh)">
+    <rect x="512" y="104" width="250" height="74" rx="16" fill="#ffffff"/>
+  </g>
+  <circle cx="548" cy="141" r="18" fill="#dcfce7"/>
+  <path d="M540 141l6 6 10-11" fill="none" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="576" y="136" font-size="14" font-weight="800" fill="#0f1217">Delivered</text>
+  <text x="576" y="156" font-size="11.5" fill="#6b7280">Prepaid order · Uyo</text>
+
+  <!-- floating card: payout -->
+  <g filter="url(#sh)">
+    <rect x="38" y="402" width="250" height="74" rx="16" fill="#ffffff"/>
+  </g>
+  <circle cx="74" cy="439" r="18" fill="#fff0eb"/>
+  <rect x="64" y="432" width="20" height="14" rx="3" fill="none" stroke="#E84B1A" stroke-width="2"/>
+  <path d="M64 437h20" stroke="#E84B1A" stroke-width="2"/>
+  <text x="102" y="434" font-size="14" font-weight="800" fill="#0f1217">Payout sent</text>
+  <text x="102" y="454" font-size="11.5" fill="#6b7280">Same working day</text>
+</svg>

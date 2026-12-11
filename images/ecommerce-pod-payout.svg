@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0f1217" flood-opacity=".16"/>
+    </filter>
+  </defs>
+
+  <!-- background -->
+  <rect width="800" height="600" rx="24" fill="#f8f9fb"/>
+  <circle cx="660" cy="110" r="170" fill="#fff0eb"/>
+  <circle cx="120" cy="520" r="150" fill="#e8f0fb"/>
+
+  <!-- phone -->
+  <g filter="url(#sh)">
+    <rect x="232" y="40" width="336" height="600" rx="44" fill="#0f1217"/>
+  </g>
+  <rect x="244" y="52" width="312" height="600" rx="34" fill="#1e2433"/>
+  <rect x="350" y="62" width="100" height="18" rx="9" fill="#0f1217"/>
+  <text x="400" y="138" font-size="44" font-weight="300" fill="#ffffff" text-anchor="middle">4:12</text>
+  <text x="400" y="164" font-size="13" fill="#ffffff" fill-opacity=".7" text-anchor="middle">Thursday</text>
+
+  <!-- notification 1: payment collected -->
+  <g filter="url(#sh)">
+    <rect x="260" y="196" width="280" height="96" rx="18" fill="#ffffff"/>
+  </g>
+  <rect x="276" y="212" width="22" height="22" rx="6" fill="#E84B1A"/>
+  <text x="287" y="228" font-size="12" font-weight="900" fill="#ffffff" text-anchor="middle">T</text>
+  <text x="308" y="227" font-size="11" fill="#6b7280">TOR DELIVERY · now</text>
+  <text x="276" y="256" font-size="14.5" font-weight="800" fill="#0f1217">Payment collected</text>
+  <text x="276" y="277" font-size="12.5" fill="#4b5563">₦24,000 collected at the door</text>
+
+  <!-- notification 2: delivered -->
+  <g filter="url(#sh)">
+    <rect x="260" y="306" width="280" height="96" rx="18" fill="#ffffff"/>
+  </g>
+  <rect x="276" y="322" width="22" height="22" rx="6" fill="#E84B1A"/>
+  <text x="287" y="338" font-size="12" font-weight="900" fill="#ffffff" text-anchor="middle">T</text>
+  <text x="308" y="337" font-size="11" fill="#6b7280">TOR DELIVERY · 2m ago</text>
+  <text x="276" y="366" font-size="14.5" font-weight="800" fill="#0f1217">Order delivered</text>
+  <text x="276" y="387" font-size="12.5" fill="#4b5563">Pay on Delivery order · Uyo</text>
+
+  <!-- notification 3: payout -->
+  <g filter="url(#sh)">
+    <rect x="260" y="416" width="280" height="96" rx="18" fill="#ffffff"/>
+  </g>
+  <rect x="276" y="432" width="22" height="22" rx="6" fill="#16a34a"/>
+  <path d="M281 443l4 4 7-8" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="308" y="447" font-size="11" fill="#6b7280">TOR DELIVERY · today</text>
+  <text x="276" y="476" font-size="14.5" font-weight="800" fill="#0f1217">Payout sent</text>
+  <text x="276" y="497" font-size="12.5" fill="#4b5563">Today's POD money is on its way</text>
+
+  <!-- fade phone bottom into background -->
+  <rect x="0" y="560" width="800" height="40" fill="#f8f9fb"/>
+  <rect x="0" y="0" width="800" height="600" rx="24" fill="none" stroke="#e5e7eb"/>
+</svg>
